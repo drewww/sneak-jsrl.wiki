@@ -7,3 +7,9 @@ The computer ejects a disc labeled `yendor.dat`. You shove it into your backpack
 1. No surprises; make enemy behavior obvious. (Think "Into the Breach")
 2. Amplify difficulty over time; the longer you stick around the harder it gets. (Think "Invisible, Inc.")
 3. Success should feel cool and clever, like you solved a puzzle. You're smarter, not stronger. (Think "Hoplite.")
+
+## Components
+1. Movement
+2. Enemies
+3. Level Generation
+4. World
